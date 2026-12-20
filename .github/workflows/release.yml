@@ -1,0 +1,71 @@
+name: Release Dev edition
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: Branch or commit of agus-workspace to build
+        default: main
+        required: false
+      notes:
+        description: What changed (shown on the release)
+        default: New version of Agus Workspace Dev.
+        required: false
+
+permissions:
+  contents: write
+
+concurrency: release
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - name: Get the app code (private repo)
+        uses: actions/checkout@v4
+        with:
+          repository: agustblend/agus-workspace
+          ref: ${{ inputs.ref }}
+          ssh-key: ${{ secrets.CODE_DEPLOY_KEY }}
+          path: app
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+
+      - uses: dtolnay/rust-toolchain@stable
+
+      - uses: swatinem/rust-cache@v2
+        with:
+          workspaces: app/src-tauri -> target
+
+      - name: Install packages
+        working-directory: app
+        run: npm ci
+
+      - name: Read version
+        id: v
+        shell: pwsh
+        run: |
+          $v = (Get-Content app/src-tauri/tauri.dev.conf.json -Raw | ConvertFrom-Json).version
+          "version=$v" >> $env:GITHUB_OUTPUT
+
+      - name: Build, sign and publish
+        uses: tauri-apps/tauri-action@v0
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
+          TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
+          AW_DATA_DIR: CreatorFinanceDev
+          VITE_AW_EDITION: dev
+        with:
+          projectPath: app
+          args: --config src-tauri/tauri.dev.conf.json --config src-tauri/tauri.release.conf.json
+          tagName: dev-v${{ steps.v.outputs.version }}
+          releaseName: Agus Workspace Dev ${{ steps.v.outputs.version }}
+          releaseBody: ${{ inputs.notes }}
+          releaseDraft: false
+          prerelease: false
+          includeUpdaterJson: true
