@@ -1,15 +1,15 @@
 {
-  "version": "0.45.0",
+  "version": "0.46.0",
   "notes": "New version of Agus Workspace. Open the app and press \"Update and restart\".",
-  "pub_date": "2026-12-23T19:48:08.458Z",
+  "pub_date": "2026-12-26T04:41:58.061Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUK1Jqa2R3T3FoK0RxNG9pUTlkaGtOUVFQTzJtM0JFZjFDemNMTkRzQldXZExiZG81RlI1aTFscU9GV0FiR3Q3T0JONzg5aEJvQmtTaHhEWkdNUWE4MmFjWkgrTHdURXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDU1Mjg0CWZpbGU6QWd1cyBXb3Jrc3BhY2VfMC40NS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQ1LjAKOTl6dW5MbUN6cGlvcm5QVGhlY1dVM1laWEVxVko4Z3RJRUcrSjVCc2l0ZzhlN0JGSFpvNXBtN2RhbmdINndBa2JYajBHS29PanQvTVh2WGxvbnZIQnc9PQo=",
-      "url": "https://github.com/agustblend/agus-workspace-updates/releases/download/v0.45.0/Agus.Workspace_0.45.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUK1Jqa2R3T3FoK0pWbzBMMTgwYmxZQWRnbmQ0cFFmVlV6WEZqb0NUOHBWNGROcVZUNlRUdkRrOEphUlBxaUk3elptOFEvUFNWZURFOVJDa0pzc3EyTTkrb1drL2VTY2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjYwMTEzCWZpbGU6QWd1cyBXb3Jrc3BhY2VfMC40Ni4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQ2LjAKNzFtSUZHMCs3YW1jMmQycVR1U0dDazY0ak1aNVh0eURCdUdVdVVwcDNodEFDVlRyVXczS0M2YlVFbzBQdjB2QlRxZTFEdVdhWklYZVowOSs4U2E4QlE9PQo=",
+      "url": "https://github.com/agustblend/agus-workspace-updates/releases/download/v0.46.0/Agus.Workspace_0.46.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUK1Jqa2R3T3FoK0RxNG9pUTlkaGtOUVFQTzJtM0JFZjFDemNMTkRzQldXZExiZG81RlI1aTFscU9GV0FiR3Q3T0JONzg5aEJvQmtTaHhEWkdNUWE4MmFjWkgrTHdURXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDU1Mjg0CWZpbGU6QWd1cyBXb3Jrc3BhY2VfMC40NS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQ1LjAKOTl6dW5MbUN6cGlvcm5QVGhlY1dVM1laWEVxVko4Z3RJRUcrSjVCc2l0ZzhlN0JGSFpvNXBtN2RhbmdINndBa2JYajBHS29PanQvTVh2WGxvbnZIQnc9PQo=",
-      "url": "https://github.com/agustblend/agus-workspace-updates/releases/download/v0.45.0/Agus.Workspace_0.45.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUK1Jqa2R3T3FoK0pWbzBMMTgwYmxZQWRnbmQ0cFFmVlV6WEZqb0NUOHBWNGROcVZUNlRUdkRrOEphUlBxaUk3elptOFEvUFNWZURFOVJDa0pzc3EyTTkrb1drL2VTY2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjYwMTEzCWZpbGU6QWd1cyBXb3Jrc3BhY2VfMC40Ni4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjQ2LjAKNzFtSUZHMCs3YW1jMmQycVR1U0dDazY0ak1aNVh0eURCdUdVdVVwcDNodEFDVlRyVXczS0M2YlVFbzBQdjB2QlRxZTFEdVdhWklYZVowOSs4U2E4QlE9PQo=",
+      "url": "https://github.com/agustblend/agus-workspace-updates/releases/download/v0.46.0/Agus.Workspace_0.46.0_x64-setup.exe"
     }
   }
 }
