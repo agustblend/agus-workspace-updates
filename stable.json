@@ -1,15 +1,15 @@
 {
-  "version": "0.53.0",
-  "notes": "Dedicated Updates page. Every version of the app in one place, with what changed and a button that takes you there.\n- New feature: Dedicated Updates page. The installed version, what you missed, the latest release and the whole history.\n- New feature: Direct feature navigation. Goes to the exact place of the app where a change lives and points at it.\n- New feature: Release notes preview. Read what a new version brings before you install it.\n- New feature: Month-end summary. In the last five days of the month, Today has this month's reports ready to copy for Discord.\n- New feature: Pin pages. The pin keeps an idea or a note at the top of its list.\n- Bug fix: Search input fix. Typing in a search no longer draws a grey rectangle behind the words.",
-  "pub_date": "2026-12-30T00:09:18.472Z",
+  "version": "0.54.0",
+  "notes": "Drag and drop rebuilt. You move the real row, the others make room, and it stays exactly where you see it land.\n- New feature: Manual item order. Items can be ordered inside their category, not only moved to another one.\n- New feature: Repeat a focus session. A button on each finished session brings its name and its time back to the timer.\n- New feature: Year summary for Discord. Copies the year in a few lines: each game, the best month, what is pending and the total.\n- Improvement: Drag and drop rebuilt. The rows open a space while you drag, and letting go drops it in that space.\n- Improvement: Category reordering. While you drag a category, all of them close to their titles so they fit on the screen.",
+  "pub_date": "2026-12-30T23:53:40.411Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUK1Jqa2R3T3FoK0lJa01BK1o0d2xGc1RLZmtrK1N5NjNTUi90OTNUV1A3RFRtZys0TlZIUWxwenFlRXQzbFR0TkxvZXl4TzBjZ1NLVlhRSnZVbFlTZEhkNXlJd1FUQkF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTg5MzQ0CWZpbGU6QWd1cyBXb3Jrc3BhY2VfMC41My4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUzLjAKTE91YVkvdGRjWkk2LzFNUGR5eGZ4QWhvSVZQS2djSnh3cEJjYS9OdnFvTmRPR3FJQ1N3TldyQ1VVY1BPdHpacTR4NUlDVElPaUNoMnBMLzZhajJzQXc9PQo=",
-      "url": "https://github.com/agustblend/agus-workspace-updates/releases/download/v0.53.0/Agus.Workspace_0.53.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUK1Jqa2R3T3FoK0JBUW1lSWpjSGxqVmltckEvd090QVc2ZHhJN0FTdHNwczBwRTBxaTM5QlZ2czJBMEVxcDhMTGpUTk9MVHdXdUY5R2hVSFlZTWtrZDY0RTcrenUyMUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njc0ODE1CWZpbGU6QWd1cyBXb3Jrc3BhY2VfMC41NC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjU0LjAKTTJkVFN4ZHVqZkdwY3A0bU1jU2VqNkZ1cEVYb1FXakhTZnZ3OW16T25TREpDRTlobXVJa1dFNUZpUDRSbEYxZTlIZTArRmtQeC8wZnY0RTRad0ppQlE9PQo=",
+      "url": "https://github.com/agustblend/agus-workspace-updates/releases/download/v0.54.0/Agus.Workspace_0.54.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUK1Jqa2R3T3FoK0lJa01BK1o0d2xGc1RLZmtrK1N5NjNTUi90OTNUV1A3RFRtZys0TlZIUWxwenFlRXQzbFR0TkxvZXl4TzBjZ1NLVlhRSnZVbFlTZEhkNXlJd1FUQkF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTg5MzQ0CWZpbGU6QWd1cyBXb3Jrc3BhY2VfMC41My4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjUzLjAKTE91YVkvdGRjWkk2LzFNUGR5eGZ4QWhvSVZQS2djSnh3cEJjYS9OdnFvTmRPR3FJQ1N3TldyQ1VVY1BPdHpacTR4NUlDVElPaUNoMnBMLzZhajJzQXc9PQo=",
-      "url": "https://github.com/agustblend/agus-workspace-updates/releases/download/v0.53.0/Agus.Workspace_0.53.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUK1Jqa2R3T3FoK0JBUW1lSWpjSGxqVmltckEvd090QVc2ZHhJN0FTdHNwczBwRTBxaTM5QlZ2czJBMEVxcDhMTGpUTk9MVHdXdUY5R2hVSFlZTWtrZDY0RTcrenUyMUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njc0ODE1CWZpbGU6QWd1cyBXb3Jrc3BhY2VfMC41NC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjU0LjAKTTJkVFN4ZHVqZkdwY3A0bU1jU2VqNkZ1cEVYb1FXakhTZnZ3OW16T25TREpDRTlobXVJa1dFNUZpUDRSbEYxZTlIZTArRmtQeC8wZnY0RTRad0ppQlE9PQo=",
+      "url": "https://github.com/agustblend/agus-workspace-updates/releases/download/v0.54.0/Agus.Workspace_0.54.0_x64-setup.exe"
     }
   }
 }
