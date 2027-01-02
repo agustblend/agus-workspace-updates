@@ -1,15 +1,15 @@
 {
-  "version": "0.55.0",
-  "notes": "Simpler Discord copy. Reports are copied with English numbers, without subtotals and without the month twice.\n- New feature: Next piece of a series. From Runway Cutscene 1 it makes Runway Cutscene 2, with the same category, price and steps.\n- New feature: ARQ and Santander difference. Under the two rates, how many more pesos the better one leaves you.\n- Improvement: Simpler Discord copy. Numbers go as 1,382,000, and only the title, the items and the total are left.",
-  "pub_date": "2027-01-02T00:57:20.695Z",
+  "version": "0.56.0",
+  "notes": "Dollars on every item. Each item of a report shows what it is worth in dollars, under its Robux.\n- New feature: Dollars on every item. A small amount under the Robux of each item, with the same rate as the total.\n- New feature: Undo a deleted page. After deleting an idea or a note, a button brings it back for ten seconds.\n- New feature: Move a task to another game. Open a task and choose its game. Notes, steps, color and references go with it.",
+  "pub_date": "2027-01-02T05:56:31.968Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUK1Jqa2R3T3FoK0loSFM3Kzc5T1liYTA1RFVPc251clExbkdLMkNRcVJpeXdReC8wTmE2ZkRlazRHM0lGVEV5bXQwak0yK2NIZVFEMVBJZjF2R1QxRjRvdWhLV2NIc0FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODUxNDM3CWZpbGU6QWd1cyBXb3Jrc3BhY2VfMC41NS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjU1LjAKVks3VGlHQmNQWjl2WWk1WlBiVW55T2ljbmNBOEdseStKWHJoM2N6RGJCSDB5Vng4WXl2ME9zcERIV0x6Ty9Sb2ZldlF3bXBsYmQ4OXpZNm9IanVCQ2c9PQo=",
-      "url": "https://github.com/agustblend/agus-workspace-updates/releases/download/v0.55.0/Agus.Workspace_0.55.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUK1Jqa2R3T3FoK0IzMDJBbDhqVXRuUitiU1YraVNhRUVxV2w0Mzlpd3ZMb0hSVW5rbk5jK2REZjI3clFjbFN3aDhvd2F3MkRMNFZ6dmJXV2pBcWtTVExTWWQ5ZjRkRVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODY5Mzg4CWZpbGU6QWd1cyBXb3Jrc3BhY2VfMC41Ni4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjU2LjAKS2E4T1A3bGVYU3hlbVVOaFBOSzdqYWhvdVFSRXFqWWZYNmRwOEEyOEZFVnZwaE13c0dmTHF4SDEvWWlRN2RiWlltR0g4alkvN0doLzJwdHpVOHZaQUE9PQo=",
+      "url": "https://github.com/agustblend/agus-workspace-updates/releases/download/v0.56.0/Agus.Workspace_0.56.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUK1Jqa2R3T3FoK0loSFM3Kzc5T1liYTA1RFVPc251clExbkdLMkNRcVJpeXdReC8wTmE2ZkRlazRHM0lGVEV5bXQwak0yK2NIZVFEMVBJZjF2R1QxRjRvdWhLV2NIc0FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODUxNDM3CWZpbGU6QWd1cyBXb3Jrc3BhY2VfMC41NS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjU1LjAKVks3VGlHQmNQWjl2WWk1WlBiVW55T2ljbmNBOEdseStKWHJoM2N6RGJCSDB5Vng4WXl2ME9zcERIV0x6Ty9Sb2ZldlF3bXBsYmQ4OXpZNm9IanVCQ2c9PQo=",
-      "url": "https://github.com/agustblend/agus-workspace-updates/releases/download/v0.55.0/Agus.Workspace_0.55.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUK1Jqa2R3T3FoK0IzMDJBbDhqVXRuUitiU1YraVNhRUVxV2w0Mzlpd3ZMb0hSVW5rbk5jK2REZjI3clFjbFN3aDhvd2F3MkRMNFZ6dmJXV2pBcWtTVExTWWQ5ZjRkRVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODY5Mzg4CWZpbGU6QWd1cyBXb3Jrc3BhY2VfMC41Ni4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjU2LjAKS2E4T1A3bGVYU3hlbVVOaFBOSzdqYWhvdVFSRXFqWWZYNmRwOEEyOEZFVnZwaE13c0dmTHF4SDEvWWlRN2RiWlltR0g4alkvN0doLzJwdHpVOHZaQUE9PQo=",
+      "url": "https://github.com/agustblend/agus-workspace-updates/releases/download/v0.56.0/Agus.Workspace_0.56.0_x64-setup.exe"
     }
   }
 }
